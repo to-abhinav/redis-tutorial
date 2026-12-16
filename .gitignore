@@ -1,6 +1,8 @@
 # Dependencies
 node_modules/
 setup-local-redis/node_modules/
+site-banner/node_modules/
+TTL/node_modules/
 
 # npm logs and cache
 npm-debug.log*
