@@ -1,0 +1,34 @@
+# Dependencies
+node_modules/
+setup-local-redis/node_modules/
+
+# npm logs and cache
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.npm/
+.yarn/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Docker
+docker-compose.override.yml
+*.dockerignore
+
+# IDE/editor
+.vscode/
+.idea/
+*.code-workspace
+.DS_Store
+Thumbs.db
+
+# Build output and temporary files
+dist/
+build/
+coverage/
+*.log
+*.tmp
+*.swp
