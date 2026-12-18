@@ -1,0 +1,17 @@
+{
+  "name": "BullMQ-confirm-jobs",
+  "version": "1.0.0",
+  "description": "",
+  "license": "ISC",
+  "author": "Abhinav Tomar",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "bullmq": "^6.7.15",
+    "express": "^5.3.0",
+    "ioredis": "^6.2.0"
+  }
+}
